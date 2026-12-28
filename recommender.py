@@ -49,7 +49,7 @@ def load_movies(source) -> pd.DataFrame:
     df = pd.read_csv(source)
 
     if "adult" in df.columns:
-        df = df[df["adult"] != True]  # noqa: E712  (column may hold strings)
+        df = df[df["adult"] != True]  # not "~adult": the column may hold strings
     df = df.dropna(subset=["title", "genres", "release_date"])
     df = df[df["runtime"] > 0]
 

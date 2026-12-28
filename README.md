@@ -1,5 +1,7 @@
 # K-Means Movie Recommender
 
+[![tests](https://github.com/ashkan-rouzafzay/kmeans-movie-recommender/actions/workflows/tests.yml/badge.svg)](https://github.com/ashkan-rouzafzay/kmeans-movie-recommender/actions/workflows/tests.yml)
+
 Pick a movie you watched. The app groups ~18,000 movies with **K-means** and
 recommends the closest movies from the same cluster. Each step of the
 algorithm is shown on screen, along with what it decided.
@@ -70,3 +72,10 @@ The dataset is not included. The app needs a CSV of movies with these columns fr
 ## Tools
 
 Python, pandas, scikit-learn, matplotlib, Streamlit
+
+## Tests
+
+```bash
+pip install pytest
+pytest
+```
